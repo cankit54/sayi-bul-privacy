@@ -67,24 +67,30 @@ details[open]{border-color:var(--acc)}
 .doc main{max-width:760px}.doc h1{font-size:clamp(1.9rem,6vw,2.8rem)}.doc h3{margin:1.8em 0 .4em;font-size:1.08rem;color:var(--acc)}.doc .upd{margin:0 0 20px}
 .icon.small{width:76px;height:76px;border-radius:18px}
 
-.hero-in.solo{grid-template-columns:minmax(0,1fr)}
-.hero-in.solo h1{font-size:clamp(2rem,7vw,3.4rem);max-width:15em;text-wrap:balance}
+.hero h1{font-size:clamp(2rem,7vw,3.4rem);text-wrap:balance}
 .soon{display:inline-block;padding:12px 20px;border-radius:10px;border:1.5px dashed var(--mute);color:var(--mute);font-weight:700}
-@media(min-width:760px){.hero-in.solo{grid-template-columns:auto minmax(0,1fr);gap:48px;align-items:start}.hero-in.solo .icon{width:200px;height:200px;border-radius:46px;margin:0}}
 @media(min-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 </head>
 <body>
 <div class="top"><nav aria-label="Dil / Language"><a href="#tr" lang="tr" hreflang="tr">Türkçe</a><a href="#en" lang="en" hreflang="en">English</a></nav></div>
 <section class="lang" id="tr" lang="tr" data-title="Sayı Bul: İşlem Bulmacası · Destek">
-<header class="hero"><div class="hero-in solo"><img class="icon" src="img/icon.svg" width="256" height="256" alt="">
-<div class="hero-text"><h1>Sayı Bul: İşlem Bulmacası</h1><p class="sub">6 sayı, 4 işlem, tek hedef</p><p class="promo">Altı sayı, dört işlem ve bir hedef. Topla, çıkar, çarp, böl ve hedefe ulaş. Her gün herkese aynı bulmaca seni bekliyor.</p><p class="intro">Bulduğun her sonuç yeni bir sayı olur ve sonraki işlemde işine yarar. Bütün sayıları kullanmak zorunda değilsin, önemli olan doğru yolu bulmak.</p>
-<p class="cta"><span class="soon">Google Play'de yakında</span><a class="btn" href="#tr-support">Destek</a></p></div></div></header>
+<header class="hero"><div class="hero-in"><div class="hero-text"><img class="icon" src="img/icon.svg" width="256" height="256" alt="">
+<h1>Sayı Bul: İşlem&nbsp;Bulmacası</h1><p class="sub">6 sayı, 4 işlem, tek hedef</p><p class="promo">Altı sayı, dört işlem ve bir hedef. Topla, çıkar, çarp, böl ve hedefe ulaş. Her gün herkese aynı bulmaca seni bekliyor.</p><p class="intro">Bulduğun her sonuç yeni bir sayı olur ve sonraki işlemde işine yarar. Bütün sayıları kullanmak zorunda değilsin, önemli olan doğru yolu bulmak.</p>
+<p class="cta"><span class="soon">Google Play'de yakında</span><a class="btn" href="#tr-support">Destek</a></p></div>
+<div class="hero-art" aria-hidden="true"><img class="hero-shot" src="img/tr-1-oyun.jpg" width="640" height="1428" alt=""></div></div></header>
 <main>
+<section class="shots" aria-label="Ekran görüntüleri"><ul class="rail phone" tabindex="0" role="list">
+<li><img src="img/tr-1-oyun.jpg" width="640" height="1428" loading="lazy" alt="Süreli oyun: hedef 330, iki işlem yapılmış"></li>
+<li><img src="img/tr-2-sonuc.jpg" width="640" height="1428" loading="lazy" alt="Tur sonu: tam sonuç, puan ve en kısa çözüm"></li>
+<li><img src="img/tr-3-ipucu.jpg" width="640" height="1428" loading="lazy" alt="Antrenman: sıradaki işlemi gösteren ipucu"></li>
+<li><img src="img/tr-4-menu.jpg" width="640" height="1428" loading="lazy" alt="Ana menü: süreli oyun, günün bulmacası ve antrenman"></li>
+<li><img src="img/tr-5-istatistik.jpg" width="640" height="1428" loading="lazy" alt="İstatistik: puanlar ve turlar"></li>
+</ul></section>
 <section class="wrap"><h2>Özellikler</h2><div class="grid">
 <article class="card"><h3>Süreli oyun</h3><p>Her bulmaca için 60 saniyen var. Tam sonuç 100 puan, kalan her saniye bir puan daha. Hedefi tutturamasan da farkın 10 ya da daha azsa puan alırsın.</p></article>
 <article class="card"><h3>Günün bulmacası</h3><p>Her gün herkese aynı bulmaca ve tek deneme. Hafta içi orta, hafta sonu zor. Serini koru, sonucunu istersen paylaş.</p></article>
-<article class="card"><h3>Antrenman</h3><p>Süre yok, puan yok. Kolay, orta ya da zor bulmacayı seç, istediğin kadar düşün.</p></article>
+<article class="card"><h3>Antrenman</h3><p>Süre yok, puan yok. Kolay, orta ya da zor bulmacayı seç, istediğin kadar düşün. Takılırsan her gün 3 ücretsiz ipucun var.</p></article>
 <article class="card"><h3>Her bulmacanın çözümü var</h3><p>Her bulmacanın kesin bir çözümü vardır. Tur bitince en kısa yolu görürsün; belki sen de onu bulmuşsundur.</p></article>
 <article class="card"><h3>İstatistik</h3><p>Bugünün, bu haftanın, bu ayın ve genel puanın, tam sonuç oranın, serilerin ve en hızlı çözümün tek sayfada.</p></article>
 <article class="card"><h3>İnternetsiz oynanır</h3><p>İlk sürüm internete bağlanmaz ve hesap istemez. Üç kip de çevrimdışı oynanır.</p></article>
@@ -92,7 +98,7 @@ details[open]{border-color:var(--acc)}
 <section class="wrap new"><div class="panel"><h2>İlk sürüm: Sayı Bul Android'e geliyor</h2><ul class="cols">
 <li>60 saniyelik süreli oyun: orta ve zor bulmacalar</li>
 <li>Günün bulmacası: herkese aynı bulmaca, tek deneme</li>
-<li>Süresiz antrenman: kolay, orta ve zor</li>
+<li>Süresiz antrenman: kolay, orta ve zor; günde 3 ücretsiz ipucu</li>
 <li>Tur sonunda en kısa çözüm</li>
 <li>Gün, hafta, ay ve genel puanlarla istatistik</li>
 <li>Açık ve koyu görünüm, Türkçe ve İngilizce</li>
@@ -103,7 +109,7 @@ details[open]{border-color:var(--acc)}
 <details><summary>Puan nasıl hesaplanır?</summary><div class="body"><ul><li><b>Tam sonuç:</b> 100 puan ve kalan her saniye için 1 puan.</li><li><b>Fark 1–5:</b> 70 puan.</li><li><b>Fark 6–10:</b> 50 puan.</li><li>Fark daha büyükse puan yoktur.</li></ul><p>Cevabın, bulduğun sonuçlardan hedefe en yakın olanıdır. Süreli oyun ve günün bulmacası puan verir, antrenman vermez.</p></div></details>
 <details><summary>Günün bulmacası ne zaman yenilenir?</summary><div class="body"><p>Türkiye saatiyle her gece 03.00'te (00.00 UTC). Bulmaca herkese aynıdır ve tek denemen vardır; yarıda çıkarsan tur o anki sonucunla biter. Yenilenme saatini aşan turda sonuç, bulmacayı açtığın güne yazılır.</p></div></details>
 <details><summary>Oyundan çıkarsam süre akmaya devam eder mi?</summary><div class="body"><p>Hayır. Başka bir uygulamaya geçtiğinde ya da ekranı kapattığında süre durur, dönünce kaldığı yerden sürer.</p></div></details>
-<details><summary>İpucu ya da sıralama tablosu var mı?</summary><div class="body"><p>Android'in ilk sürümünde ikisi de yok. Tur bitince en kısa çözümü görürsün; puanlarını <b>İstatistik</b> sayfasından izleyebilirsin.</p></div></details>
+<details><summary>İpucu ya da sıralama tablosu var mı?</summary><div class="body"><p>Antrenmanda her gün 3 ücretsiz ipucu alırsın; ipucu sıradaki işlemi gösterir. Haklar her gün UTC gece yarısında (Türkiye'de 03.00) yenilenir; reklam izlemek ya da ücret ödemek gerekmez.</p><p>Sıralama tablosu Android'in ilk sürümünde yok; puanlarını <b>İstatistik</b> sayfasından izleyebilirsin.</p></div></details>
 <details><summary>Oyun internet ister mi?</summary><div class="body"><p>İlk sürüm internet istemez, bütün kipler çevrimdışı oynanır. Ayarlar'daki gizlilik politikası bağlantısı tarayıcında açılır ve bağlantı ister.</p></div></details>
 <details><summary>Oyunda reklam ya da satın alma var mı?</summary><div class="body"><p>İlk sürümde ikisi de yok. Sonraki sürümlerde reklam olabilir; ayrıntısı <a href="./#tr">gizlilik politikasında</a> yazar.</p></div></details>
 <details><summary>İstatistiklerim yeni telefonuma geçer mi?</summary><div class="body"><p>İstatistikler cihazında durur. Telefonunun yedeği açıksa o yedeğe de girer ve yedekten kurduğun telefona geri gelebilir. Yedek yoksa oyunu kaldırınca kayıt silinir.</p></div></details>
@@ -114,14 +120,22 @@ details[open]{border-color:var(--acc)}
 <footer class="wrap foot"><a href="./#tr">Gizlilik Politikası</a> · <a href="https://turkerbozkurt.github.io/sayibul/#tr">iPhone ve iPad sürümü</a></footer>
 </section>
 <section class="lang" id="en" lang="en" data-title="Find the Number: Math Puzzle · Support">
-<header class="hero"><div class="hero-in solo"><img class="icon" src="img/icon.svg" width="256" height="256" alt="">
-<div class="hero-text"><h1>Find the Number: Math Puzzle</h1><p class="sub">6 numbers, 4 operations, 1 target</p><p class="promo">Six numbers, four operations and one target. Add, subtract, multiply and divide your way to it. Everyone gets the same puzzle each day.</p><p class="intro">Every result becomes a new number you can use in the next step. You don't have to use all six; what matters is finding the way.</p>
-<p class="cta"><span class="soon">Coming soon to Google Play</span><a class="btn" href="#en-support">Support</a></p></div></div></header>
+<header class="hero"><div class="hero-in"><div class="hero-text"><img class="icon" src="img/icon.svg" width="256" height="256" alt="">
+<h1>Find the Number: Math Puzzle</h1><p class="sub">6 numbers, 4 operations, 1 target</p><p class="promo">Six numbers, four operations and one target. Add, subtract, multiply and divide your way to it. Everyone gets the same puzzle each day.</p><p class="intro">Every result becomes a new number you can use in the next step. You don't have to use all six; what matters is finding the way.</p>
+<p class="cta"><span class="soon">Coming soon to Google Play</span><a class="btn" href="#en-support">Support</a></p></div>
+<div class="hero-art" aria-hidden="true"><img class="hero-shot" src="img/en-1-oyun.jpg" width="640" height="1428" alt=""></div></div></header>
 <main>
+<section class="shots" aria-label="Screenshots"><ul class="rail phone" tabindex="0" role="list">
+<li><img src="img/en-1-oyun.jpg" width="640" height="1428" loading="lazy" alt="Timed game: target 330, two operations made"></li>
+<li><img src="img/en-2-sonuc.jpg" width="640" height="1428" loading="lazy" alt="End of a round: exact result, points and the shortest solution"></li>
+<li><img src="img/en-3-ipucu.jpg" width="640" height="1428" loading="lazy" alt="Practice: a hint showing the next step"></li>
+<li><img src="img/en-4-menu.jpg" width="640" height="1428" loading="lazy" alt="Main menu: timed game, daily puzzle and practice"></li>
+<li><img src="img/en-5-istatistik.jpg" width="640" height="1428" loading="lazy" alt="Statistics: points and rounds"></li>
+</ul></section>
 <section class="wrap"><h2>Features</h2><div class="grid">
 <article class="card"><h3>Timed game</h3><p>You have 60 seconds for each puzzle. An exact result is 100 points, plus one for every second left. Finishing within 10 of the target still scores.</p></article>
 <article class="card"><h3>Daily puzzle</h3><p>The same puzzle for everyone, every day, with a single try. Medium on weekdays, hard at weekends. Keep your streak and share your result if you like.</p></article>
-<article class="card"><h3>Practice</h3><p>No clock and no points. Pick an easy, medium or hard puzzle and think for as long as you want.</p></article>
+<article class="card"><h3>Practice</h3><p>No clock and no points. Pick an easy, medium or hard puzzle and think for as long as you want. If you get stuck, you have 3 free hints every day.</p></article>
 <article class="card"><h3>Every puzzle can be solved</h3><p>Each puzzle has an exact solution. When the round ends you see the shortest way; maybe you found it too.</p></article>
 <article class="card"><h3>Statistics</h3><p>Your points for today, this week, this month and all time, your exact rate, your streaks and your fastest solution, all on one page.</p></article>
 <article class="card"><h3>Plays offline</h3><p>The first version doesn't connect to the internet or ask for an account. All three modes work offline.</p></article>
@@ -129,7 +143,7 @@ details[open]{border-color:var(--acc)}
 <section class="wrap new"><div class="panel"><h2>First release: Find the Number is coming to Android</h2><ul class="cols">
 <li>60-second timed game with medium and hard puzzles</li>
 <li>Daily puzzle: the same for everyone, one try</li>
-<li>Practice without a clock: easy, medium and hard</li>
+<li>Practice without a clock: easy, medium and hard, with 3 free hints a day</li>
 <li>The shortest solution at the end of each round</li>
 <li>Statistics with daily, weekly, monthly and all-time points</li>
 <li>Light and dark appearance, English and Turkish</li>
@@ -140,7 +154,7 @@ details[open]{border-color:var(--acc)}
 <details><summary>How is the score calculated?</summary><div class="body"><ul><li><b>Exact result:</b> 100 points plus 1 for every second left.</li><li><b>Off by 1–5:</b> 70 points.</li><li><b>Off by 6–10:</b> 50 points.</li><li>A larger gap scores nothing.</li></ul><p>Your answer is whichever of your results is closest to the target. The timed game and the daily puzzle give points; practice doesn't.</p></div></details>
 <details><summary>When does the daily puzzle change?</summary><div class="body"><p>Every day at 00:00 UTC. Everyone gets the same puzzle and has one try; if you leave midway, the round ends with your current result. If a round runs past the change, the result counts for the day you opened the puzzle.</p></div></details>
 <details><summary>Does the clock keep running if I leave the game?</summary><div class="body"><p>No. The clock stops when you switch to another app or turn off the screen, and continues when you come back.</p></div></details>
-<details><summary>Are there hints or leaderboards?</summary><div class="body"><p>Not in the first Android version. You see the shortest solution when a round ends, and you can follow your points on the <b>Statistics</b> page.</p></div></details>
+<details><summary>Are there hints or leaderboards?</summary><div class="body"><p>Practice gives you 3 free hints every day; a hint shows the next step. They renew at midnight UTC; no ads to watch and nothing to pay.</p><p>There are no leaderboards in the first Android version; you can follow your points on the <b>Statistics</b> page.</p></div></details>
 <details><summary>Does the game need the internet?</summary><div class="body"><p>The first version doesn't; every mode works offline. The privacy policy link in Settings opens in your browser and needs a connection.</p></div></details>
 <details><summary>Are there ads or purchases?</summary><div class="body"><p>Neither in the first version. Later versions may contain ads; the <a href="./#en">privacy policy</a> has the details.</p></div></details>
 <details><summary>Will my statistics move to my new phone?</summary><div class="body"><p>Statistics stay on your device. If your phone's backup is on, they are included in it and can come back on a phone you set up from that backup. Without a backup, removing the game deletes the record.</p></div></details>
